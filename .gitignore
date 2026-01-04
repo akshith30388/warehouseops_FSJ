@@ -1,0 +1,20 @@
+# ===== Maven =====
+target/
+*.log
+
+# ===== Eclipse / STS =====
+.classpath
+.project
+.settings/
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+*.swp
+*.bak
+
+# ===== Optional (uncomment if needed) =====
+# *.iml
+# .idea/
